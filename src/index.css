@@ -1,0 +1,32 @@
+:root {
+  font-family: "Segoe UI", system-ui, "Nirmala UI", sans-serif;
+  color: #211936;
+  background: #f7f6fb;
+  font-synthesis: none;
+  --canvas: #f7f6fb;
+  --surface: #fff;
+  --ink: #211936;
+  --muted: #685f79;
+  --border: #ebe7f2;
+  --accent: #6442c6;
+  --accent-dark: #5030ad;
+  --accent-soft: #f1ebff;
+  --radius: 17px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; }
+button, select, input { font: inherit; }
+button { color: inherit; cursor: pointer; }
+button, a, select, input { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible, select:focus-visible, input:focus-visible {
+  outline: 3px solid #8965e8;
+  outline-offset: 3px;
+}
+h1, h2, h3, p { margin: 0; }
+h1, h2, h3 { line-height: 1.15; }
+h1 { font-size: clamp(2rem, 3.4vw, 3.1rem); letter-spacing: -.052em; }
+h2 { font-size: 1.16rem; letter-spacing: -.023em; }
+h3 { font-size: .99rem; letter-spacing: -.012em; }
+:lang(bn) { font-family: "Nirmala UI", "Noto Sans Bengali", system-ui, sans-serif; letter-spacing: normal; }
+a { color: var(--accent-dark); }

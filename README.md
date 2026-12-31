@@ -1,0 +1,2 @@
+# BCS Insights
+Personal study desk. Run npm install and npm run dev -- --host 127.0.0.1. Start with the dashboard. Open a subject to study from your own materials. Study time is saved in this browser. No public hosting, login or cross-device sync. Use your own background audio file.
